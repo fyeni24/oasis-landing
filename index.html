@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OASIS – Digitale Fallverwaltung für Kanzleien und Nachlassverwaltung</title>
+  <meta name="description" content="OASIS ist ein modernes Fallverwaltungssystem für Kanzleien, Nachlassverwalter und Rechtsprofis. Verwalten Sie Fälle, Erben, Fristen und Dokumente digital und effizient." />
+  <meta name="keywords" content="Fallverwaltung Software, digitale Aktenverwaltung, Nachlassverwaltung Software, Kanzlei Software, Fristenmanagement System, Dokumentenverwaltung Software" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="OASIS – Digitale Fallverwaltung für Kanzleien" />
+  <meta property="og:description" content="Modernes Fallverwaltungssystem für strukturierte Verwaltung von Fällen, Erben, Dokumenten und Fristen." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="nav-logo" onclick="scrollToTop(event)">
+        <img src="assets/Logo.png" alt="OASIS Logo" class="logo-img" />
+        <div class="logo-text">
+          <span class="logo-name">OASIS</span>
+          <span class="logo-sub">Fallverwaltungssystem</span>
+        </div>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#funktionen">Funktionen</a>
+        <a href="#screenshots">Screenshots</a>
+        <a href="#anwendungsfaelle">Anwendungsfälle</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontakt" class="btn btn-outline-nav">Demo anfragen</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Menü öffnen">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Fallverwaltungssystem v1.0
+        </div>
+        <h1 class="hero-headline">
+          Digitale Fallverwaltung für Kanzleien und Nachlassverwaltung
+        </h1>
+        <p class="hero-sub">
+          OASIS ist ein modernes Fallverwaltungssystem zur strukturierten Verwaltung von Fällen, Erben, Dokumenten und Fristen – entwickelt für Rechtsprofis in Deutschland.
+        </p>
+        <div class="hero-cta">
+          <a href="#kontakt" class="btn btn-primary">Demo anfragen</a>
+          <a href="#funktionen" class="btn btn-ghost">Funktionen entdecken</a>
+        </div>
+        <p class="hero-trust">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          Professionelle Fallverwaltung für strukturierte und effiziente Arbeitsprozesse.
+        </p>
+      </div>
+      <div class="hero-visual">
+        <div class="macbook-wrap">
+          <div class="macbook">
+            <div class="macbook-screen">
+              <img src="assets/falluebersicht.png" alt="OASIS Fallübersicht Screenshot" class="screen-img" />
+            </div>
+            <div class="macbook-base">
+              <div class="macbook-notch"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-wave">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#f8faff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ===== TRUST BAR ===== -->
+  <section class="trust-bar">
+    <div class="container trust-inner">
+      <p class="trust-label">Vertraut von Rechtsprofis in ganz Deutschland</p>
+      <div class="trust-items">
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+          <span>Kanzleien</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2"><path d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          <span>Nachlassverwalter</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+          <span>Gerichte &amp; Behörden</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1d4ed8" stroke-width="2"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          <span>Betreuungsbüros</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURES ===== -->
+  <section class="features" id="funktionen">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Funktionen</span>
+        <h2>Alles, was Sie für professionelle Fallverwaltung brauchen</h2>
+        <p>OASIS vereint alle wichtigen Werkzeuge für Kanzleien und Nachlassverwalter in einer übersichtlichen Plattform.</p>
+      </div>
+      <div class="features-grid">
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg>
+          </div>
+          <h3>Fallverwaltung</h3>
+          <p>Verwalten Sie alle Fälle übersichtlich mit Aktenzeichen, Bearbeitern und Status. Schnelle Suche und Filter für maximale Effizienz.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <h3>Erbenverwaltung</h3>
+          <p>Strukturierte Verwaltung von Erben inklusive Kontaktdaten, Erbquoten und Bankdaten. Serienbrief-Funktion inklusive.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <h3>Fristenmanagement</h3>
+          <p>Automatische Übersicht über wichtige Fristen und Termine. Überfällige Fristen werden sofort hervorgehoben.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <h3>Dokumentgenerierung</h3>
+          <p>Erstellen Sie automatisch Dokumente und PDF-Berichte für Ihre Fälle – Nachlassverzeichnisse, Deckblätter und mehr.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <h3>Zeiterfassung</h3>
+          <p>Erfassen Sie Tätigkeiten und Arbeitszeiten direkt im jeweiligen Fall. Vollständige Nachvollziehbarkeit aller Aktivitäten.</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+          </div>
+          <h3>Stammdatenverwaltung</h3>
+          <p>Verwalten Sie Tätigkeiten, Notare und weitere Stammdaten zentral an einem Ort für alle Fälle.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SCREENSHOTS SHOWCASE ===== -->
+  <section class="screenshots" id="screenshots">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Screenshots</span>
+        <h2>Sehen Sie OASIS in Aktion</h2>
+        <p>Intuitive Benutzeroberfläche, die Ihren Arbeitsalltag vereinfacht.</p>
+      </div>
+
+      <div class="screenshot-tabs">
+        <button class="tab-btn active" data-tab="0">Fallübersicht</button>
+        <button class="tab-btn" data-tab="1">Erbenverwaltung</button>
+        <button class="tab-btn" data-tab="2">Fristenübersicht</button>
+        <button class="tab-btn" data-tab="3">Dokumente</button>
+        <button class="tab-btn" data-tab="4">Fall anlegen</button>
+      </div>
+
+      <div class="screenshot-panels">
+        <div class="screenshot-panel active" data-panel="0">
+          <div class="screenshot-frame">
+            <div class="frame-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="frame-title">OASIS – Fallübersicht</span>
+            </div>
+            <img src="assets/falluebersicht.png" alt="OASIS Fallübersicht" />
+          </div>
+          <div class="screenshot-caption">
+            <h3>Fallübersicht</h3>
+            <p>Alle Fälle zentral und übersichtlich verwalten. Suchen, filtern und direkt bearbeiten – in Sekundenschnelle.</p>
+          </div>
+        </div>
+        <div class="screenshot-panel" data-panel="1">
+          <div class="screenshot-frame">
+            <div class="frame-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="frame-title">OASIS – Erbenverwaltung</span>
+            </div>
+            <img src="assets/erbenliste.png" alt="OASIS Erbenverwaltung" />
+          </div>
+          <div class="screenshot-caption">
+            <h3>Erbenverwaltung</h3>
+            <p>Strukturierte Verwaltung von Erben und Beteiligten inklusive Erbquoten, Kontaktdaten und Dokumenten.</p>
+          </div>
+        </div>
+        <div class="screenshot-panel" data-panel="2">
+          <div class="screenshot-frame">
+            <div class="frame-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="frame-title">OASIS – Fristen</span>
+            </div>
+            <img src="assets/fristen.png" alt="OASIS Fristenübersicht" />
+          </div>
+          <div class="screenshot-caption">
+            <h3>Fristenübersicht</h3>
+            <p>Wichtige Fristen immer im Blick behalten. Überfällige, heutige und kommende Fristen auf einen Blick.</p>
+          </div>
+        </div>
+        <div class="screenshot-panel" data-panel="3">
+          <div class="screenshot-frame">
+            <div class="frame-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="frame-title">OASIS – Dokument</span>
+            </div>
+            <img src="assets/dokument.png" alt="OASIS Dokumentgenerierung" />
+          </div>
+          <div class="screenshot-caption">
+            <h3>Dokumentgenerierung</h3>
+            <p>Automatische Erstellung von PDF-Dokumenten wie Nachlassverzeichnisse, Deckblätter und Berichte.</p>
+          </div>
+        </div>
+        <div class="screenshot-panel" data-panel="4">
+          <div class="screenshot-frame">
+            <div class="frame-bar">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="frame-title">OASIS – Neuen Fall anlegen</span>
+            </div>
+            <img src="assets/fallanlagen.png" alt="OASIS Fall anlegen" />
+          </div>
+          <div class="screenshot-caption">
+            <h3>Fall anlegen</h3>
+            <p>Neue Fälle schnell und strukturiert anlegen – mit allen relevanten Stammdaten, Bearbeitern und Leistungsarten.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BENEFITS ===== -->
+  <section class="benefits" id="vorteile">
+    <div class="container benefits-inner">
+      <div class="benefits-text">
+        <span class="section-tag">Vorteile</span>
+        <h2>Warum OASIS Ihre Arbeit grundlegend verbessert</h2>
+        <p>Rechtsprofis, die OASIS einsetzen, berichten von deutlich reduzierten Verwaltungsaufwänden und mehr Zeit für das Wesentliche.</p>
+        <a href="#kontakt" class="btn btn-primary">Jetzt Demo anfragen</a>
+      </div>
+      <div class="benefits-list">
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+          </div>
+          <div>
+            <h4>Zentrale Datenverwaltung</h4>
+            <p>Alle wichtigen Informationen zu einem Fall an einem Ort – keine verstreuten Akten mehr.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+          </div>
+          <div>
+            <h4>Effiziente Arbeitsprozesse</h4>
+            <p>Optimieren Sie Ihre Abläufe durch strukturierte, digitale Prozesse und klare Zuständigkeiten.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+          </div>
+          <div>
+            <h4>Fristen immer im Blick</h4>
+            <p>Verpassen Sie keine wichtigen Termine mehr – OASIS warnt Sie rechtzeitig vor ablaufenden Fristen.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+          </div>
+          <div>
+            <h4>Professionelle Dokumentation</h4>
+            <p>Automatisch generierte Dokumente und Berichte – rechtssicher und professionell formatiert.</p>
+          </div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          </div>
+          <div>
+            <h4>Erhebliche Zeitersparnis</h4>
+            <p>Reduzieren Sie Verwaltungsaufwand durch digitale Prozesse und gewinnen Sie Zeit für Ihre Mandanten.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== USE CASES ===== -->
+  <section class="usecases" id="anwendungsfaelle">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Anwendungsfälle</span>
+        <h2>OASIS – für jeden Rechtsbereich geeignet</h2>
+        <p>Von der Nachlassverwaltung bis zum Betreuungsverfahren – OASIS passt sich Ihren Anforderungen an.</p>
+      </div>
+      <div class="usecases-grid">
+        <div class="usecase-card">
+          <div class="usecase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l3 1m0 0l-3 9a5.002 5.002 0 006.001 0M6 7l3 9M6 7l6-2m6 2l3-1m-3 1l-3 9a5.002 5.002 0 006.001 0M18 7l3 9m-3-9l-6-2m0-2v2m0 16V5m0 16H9m3 0h3"/></svg>
+          </div>
+          <h3>Nachlassverwaltung</h3>
+          <p>Verwalten Sie Nachlassfälle strukturiert und übersichtlich. Erben, Aktiva, Passiva und Dokumente an einem Ort.</p>
+          <ul class="usecase-list">
+            <li>Nachlassverzeichnisse automatisch erstellen</li>
+            <li>Erbquoten verwalten und prüfen</li>
+            <li>Fristen für Nachlassberichte überwachen</li>
+          </ul>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          </div>
+          <h3>Ergänzungspflegschaften</h3>
+          <p>Unterstützung bei der Verwaltung komplexer Verfahren mit mehreren Beteiligten und umfangreicher Dokumentation.</p>
+          <ul class="usecase-list">
+            <li>Beteiligte strukturiert erfassen</li>
+            <li>Berichte und Rechnungslegungen generieren</li>
+            <li>Sonderfristen überwachen</li>
+          </ul>
+        </div>
+        <div class="usecase-card">
+          <div class="usecase-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/></svg>
+          </div>
+          <h3>Betreuungsverfahren</h3>
+          <p>Digitale Verwaltung von Betreuungsfällen mit vollständiger Dokumentation aller Tätigkeiten und Zeiterfassung.</p>
+          <ul class="usecase-list">
+            <li>Betreute Personen verwalten</li>
+            <li>Tätigkeiten und Zeiten erfassen</li>
+            <li>Berichte für Gerichte generieren</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SEO TEXT BLOCK ===== -->
+  <section class="seo-block">
+    <div class="container seo-inner">
+      <div class="seo-content">
+        <h2>Die führende Fallverwaltung Software für Kanzleien und Nachlassverwalter</h2>
+        <p>
+          In der modernen Rechtspraxis ist eine leistungsfähige <strong>Fallverwaltung Software</strong> unverzichtbar. OASIS bietet Kanzleien, Nachlassverwaltern und Betreuungsbüros eine vollständige <strong>digitale Aktenverwaltung</strong>, die alle Prozesse von der Fallanlage bis zur Dokumentengenerierung abdeckt. Als spezialisierte <strong>Nachlassverwaltung Software</strong> ermöglicht OASIS die strukturierte Erfassung von Erben, Erbquoten und Nachlassvermögen.
+        </p>
+        <p>
+          Das integrierte <strong>Fristenmanagement System</strong> stellt sicher, dass keine wichtigen Termine übersehen werden – mit automatischen Übersichten für überfällige, heutige und kommende Fristen. Die <strong>Dokumentenverwaltung Software</strong> generiert rechtssichere PDFs auf Knopfdruck. Als umfassende <strong>Kanzlei Software</strong> vereint OASIS alle notwendigen Werkzeuge in einer modernen, intuitiven Oberfläche und reduziert den Verwaltungsaufwand erheblich.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>Häufig gestellte Fragen</h2>
+        <p>Antworten auf die wichtigsten Fragen zu OASIS.</p>
+      </div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Was ist eine Fallverwaltungssoftware?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Eine Fallverwaltungssoftware ist ein digitales System zur strukturierten Verwaltung von Rechtsfällen, Akten und zugehörigen Dokumenten. Sie ermöglicht es, alle relevanten Informationen zu einem Fall zentral zu speichern, Fristen zu überwachen und Dokumente automatisch zu generieren – und ersetzt damit papierbasierte oder unstrukturierte digitale Ablagesysteme.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Für wen ist OASIS geeignet?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>OASIS richtet sich an Rechtsanwaltskanzleien, Nachlassverwalter, Betreuungsbüros, Notariate, Amtsgerichte und alle juristischen Fachkräfte, die regelmäßig mit Fällen, Akten und Fristen arbeiten. Die Software ist besonders für Einrichtungen geeignet, die Nachlassverwaltung, Ergänzungspflegschaften oder Betreuungsverfahren bearbeiten.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Welche Funktionen bietet OASIS?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>OASIS bietet eine umfangreiche Palette an Funktionen: Fallverwaltung mit Aktenzeichen und Statusverfolgung, Erbenverwaltung mit Kontaktdaten und Erbquoten, automatisches Fristenmanagement, PDF-Dokumentgenerierung (Nachlassverzeichnisse, Deckblätter, Berichte), Zeiterfassung, Stammdatenverwaltung sowie Statistiken und Reports.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Kann OASIS für Nachlassverwaltung genutzt werden?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Ja, OASIS wurde speziell auch für die Nachlassverwaltung entwickelt. Die Software unterstützt die vollständige Verwaltung von Nachlassfällen: von der Erfassung der Erben und Erbquoten über die Dokumentation von Aktiva und Passiva bis hin zur automatischen Generierung von Nachlassverzeichnissen und Rechnungslegungen.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false">
+            Ist OASIS für Kanzleien geeignet?
+            <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 9l-7 7-7-7"/></svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolut. OASIS wurde mit Blick auf die Anforderungen von Rechtsanwaltskanzleien entwickelt. Die Software unterstützt mehrere Bearbeiter, bietet eine übersichtliche Fallverwaltung mit Aktenzeichen, ermöglicht die Zuweisung von Fällen an Sachbearbeiter und generiert professionelle Dokumente auf Knopfdruck – alles, was eine moderne Kanzlei benötigt.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="kontakt">
+    <div class="container contact-inner">
+      <div class="contact-text">
+        <span class="section-tag light">Kontakt</span>
+        <h2>Bereit für digitale Fallverwaltung?</h2>
+        <p>Kontaktieren Sie uns für weitere Informationen oder eine Demo. Wir zeigen Ihnen, wie OASIS Ihre Arbeit vereinfacht.</p>
+        <div class="contact-info-items">
+          <div class="contact-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+            <span>info@oasis-software.de</span>
+          </div>
+          <div class="contact-info-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            <span>Kostenlose Demo verfügbar</span>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name <span class="required">*</span></label>
+            <input type="text" id="name" name="name" placeholder="Ihr vollständiger Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">E-Mail <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="ihre@email.de" required />
+          </div>
+          <div class="form-group">
+            <label for="organization">Kanzlei / Organisation</label>
+            <input type="text" id="organization" name="organization" placeholder="Name Ihrer Kanzlei oder Organisation" />
+          </div>
+          <div class="form-group">
+            <label for="message">Nachricht <span class="required">*</span></label>
+            <textarea id="message" name="message" rows="5" placeholder="Beschreiben Sie kurz Ihre Anforderungen oder stellen Sie eine Frage..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+            Demo anfragen
+          </button>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Vielen Dank! Wir melden uns in Kürze bei Ihnen.
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="nav-logo" onclick="scrollToTop(event)">
+          <img src="assets/Logo.png" alt="OASIS Logo" class="logo-img" />
+          <div class="logo-text">
+            <span class="logo-name">OASIS</span>
+            <span class="logo-sub">Fallverwaltungssystem</span>
+          </div>
+        </a>
+        <p class="footer-desc">Modernes Fallverwaltungssystem für Kanzleien, Nachlassverwalter und Rechtsprofis in Deutschland.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <a href="#top" onclick="scrollToTop(event)">Startseite</a>
+          <a href="#funktionen">Funktionen</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#anwendungsfaelle">Anwendungsfälle</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
+        <div class="footer-col">
+          <h4>Rechtliches</h4>
+          <a href="#impressum">Impressum</a>
+          <a href="#datenschutz">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2025 OASIS Fallverwaltungssystem. Alle Rechte vorbehalten.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
